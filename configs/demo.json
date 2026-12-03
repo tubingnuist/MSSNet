@@ -1,0 +1,29 @@
+{
+  "stages": 2,
+  "ranks": [
+    7,
+    10
+  ],
+  "budgets": [
+    2,
+    2
+  ],
+  "lr": 0.005,
+  "d_state": 32,
+  "d_conv": 4,
+  "expand": 2,
+  "features": 8,
+  "seed": 8888,
+  "alpha_hf": 0.5,
+  "alpha_flow": 0.3,
+  "pce_weight": 0.3,
+  "patch_size": 8,
+  "patch_stride": 4,
+  "energy_threshold": 0.95,
+  "local_min_rank": 2,
+  "local_max_rank": 15,
+  "early_stop": false,
+  "tolerance": 0.0001,
+  "patience": 50,
+  "log_every": 1
+}
