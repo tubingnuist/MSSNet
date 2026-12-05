@@ -1,0 +1,11 @@
+{
+  "root": "../../datasets/dataset1",
+  "scenes": ["scene1"],
+  "step": 2,
+  "mask": "mask_3d_shift.mat",
+  "mask_key": "mask_3d_shift",
+  "scene_pattern": "{scene}.mat",
+  "gap_pattern": "{scene}_gap.mat",
+  "reference_key": "img",
+  "gap_key": "{scene}"
+}
